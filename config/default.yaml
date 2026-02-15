@@ -1,0 +1,14 @@
+# Default configuration for Groq Chat Completion workflow
+#
+# Model settings
+model: "llama-3.3-70b-versatile"
+
+# Generation parameters
+temperature: 0.5
+max_tokens: 1024
+top_p: 1.0
+stop: null
+stream: false
+
+# System prompt (set to null to skip system message)
+system_prompt: "You are a helpful assistant."
